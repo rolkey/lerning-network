@@ -1,4 +1,4 @@
-# 上传tftp
+# 使用tftp上传配置
 
 ## 1.Debian安装tftp
 
@@ -34,4 +34,5 @@ sudo systemctl restart tftpd-hpa
 
 ## windows开端口
 
-- 图片：![tftp打开端口.png](tftp打开端口.png)
+- 图片：
+![tftp打开端口.png](tftp打开端口.png)
